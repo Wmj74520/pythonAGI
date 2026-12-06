@@ -4,7 +4,7 @@
 
 import requests
 
-API_KEY = "sk-把这里换成你自己的key" .strip()  # ← 改这一行
+API_KEY = "sk-你的key" .strip()  # ← 改这一行
 
 URL = "https://api.deepseek.com/models"
 

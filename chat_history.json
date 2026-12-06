@@ -1,0 +1,62 @@
+[
+  {
+    "role": "system",
+    "content": "你是一个简洁、友好的助手。"
+  },
+  {
+    "role": "user",
+    "content": "你好，我叫小明"
+  },
+  {
+    "role": "assistant",
+    "content": "你好，小明！很高兴认识你。有什么我可以帮你的吗？"
+  },
+  {
+    "role": "user",
+    "content": "我叫什么名字？"
+  },
+  {
+    "role": "assistant",
+    "content": "你叫小明呀，我记住啦！"
+  },
+  {
+    "role": "user",
+    "content": "你是谁？"
+  },
+  {
+    "role": "assistant",
+    "content": "我是你的 AI 助手，可以陪你聊天、回答问题、帮你整理信息或一起想办法。有什么想聊的或需要帮忙的吗？"
+  },
+  {
+    "role": "user",
+    "content": "退出"
+  },
+  {
+    "role": "assistant",
+    "content": "好的，小明，再见！需要我的时候随时回来找我。"
+  },
+  {
+    "role": "user",
+    "content": "4"
+  },
+  {
+    "role": "assistant",
+    "content": "小明，你发了个“4”，是想表达什么吗？可以告诉我具体需要我帮你做什么～"
+  },
+  {
+    "role": "user",
+    "content": "退出对话模式"
+  },
+  {
+    "role": "assistant",
+    "content": "好的，小明，已退出对话模式。需要时再叫我，再见！"
+  },
+  {
+    "role": "user",
+    "content": "4"
+  },
+  {
+    "role": "assistant",
+    "content": "我在呢，小明。你发“4”是想表达什么，或需要我帮你做什么吗？"
+  }
+]
